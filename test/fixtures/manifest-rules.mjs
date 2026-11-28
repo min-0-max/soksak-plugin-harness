@@ -4,7 +4,7 @@ import path from "node:path";
 
 // The members that core docs/spec/plugins.md#pluginjson lists; any other member is an unknown member.
 export const MEMBERS = [
-  "id", "name", "description", "surface", "sections", "sidebars", "preview", "dependencies",
+  "id", "name", "description", "maker", "surface", "sections", "sidebars", "preview", "dependencies",
   "events", "extends", "contributes", "data", "sessions", "background",
 ];
 

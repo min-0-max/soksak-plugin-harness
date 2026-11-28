@@ -2,6 +2,7 @@
 
 [English](CHANGELOG.md)
 
+- H11: version은 0.0.4이고, registry format 4 build가 목록에 오른 최신 version에서 읽는 `plugin.json`의 `maker` 필드를 release한다.
 - H10: package.json의 repository 필드는 registry가 요구하는 https://github.com/min-0-max/soksak-plugin-harness 형식이다.
 - F1250-6: `plugin.json`이 `maker`를 `soksak`으로 선언한다. 배포 조직의 publisher다.
 - H9: `plugin.json`이 `make build`가 import 없는 ES module 하나로 bundle한 `maker/harness.js`를 기여해서, agents page가 core가 허용하는 파일 하나에서 group을 읽는다. version은 0.0.3이다.
