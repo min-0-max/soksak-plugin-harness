@@ -1,5 +1,6 @@
 # 기능
 
+- [o] F1250-6 — P1, core F1250을 따른다: `plugin.json`은 publisher `maker`를 `soksak`으로 선언한다. core plugin reader가 이를 요구한다. Red: 현재 core의 `validateManifest`가 HEAD의 manifest를 `plugin harness: maker is required`로 거부했다. Green: 변환된 manifest가 `validateManifest`를 통과한다.
 - [o] H1 — P1: plugin이 manifest를 선언하고 `agents.makers`에 harness group을 기여한다. 입력: 저장소에 manifest가 없었다. 기대: `plugin.json`은 surface와 sections를 선언하지 않고, `dependencies`에 `@soksak/plugin-agents`를 두며, `agents.makers`에 module `maker/group.js`를 기여한다. 이 module은 group `id` `harness`와 프로젝트 폴더 `.harness`를 export한다. `test/manifest-rules.test.mjs`는 잘못된 manifest를 각각 이유와 함께 거부한다. 결과: `make test`가 9개 시험을 통과한다.
 - [o] H2 — P1: group은 agents plugin의 `agents.makers` item schema(point version 0.1.0)가 요구하는 문자열 필드 `id`와 `name`을 가지며, 기여 range `^0.1.0`은 그 version을 포함한다. 입력: group에 `name`이 없었고, range `^0.0.1`은 0.1.0을 제외해서 item이 `connected`가 아니었다. 기대: item이 schema와 맞고 range가 point version을 포함한다. 이전 H2의 설치 부분은 H4다. 결과: `make test`가 11개 시험을 통과하며, 각 단언은 변경 전에 실패했다.
 - [o] H5 — P1: 기여 range를 `^0.0.1`로 되돌린다. 이 range는 `agents.makers`의 point version 0.0.1을 포함한다. agents plugin은 0.1.0을 0.0.1로 고쳤다. version은 0.0을 유지하기 때문이다. 입력: range가 `^0.1.0`이었다. 기대: range가 `^0.0.1`이다. 결과: `make test`가 11개 시험을 통과하며, range 단언 두 개는 변경 전에 실패했다.
