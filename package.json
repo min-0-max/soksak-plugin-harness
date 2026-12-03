@@ -1,6 +1,6 @@
 {
   "name": "@soksak/plugin-harness",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.24.0",
@@ -11,7 +11,7 @@
     "url": "https://github.com/min-0-max/soksak-plugin-harness"
   },
   "engines": {
-    "soksak": ">=0.0.61"
+    "soksak": "^0.0.61"
   },
   "files": [
     "maker",

@@ -57,6 +57,8 @@ test("package.json names the plugin release folders and runs the tests of test/"
   assert.equal(pkg.private, true);
   assert.deepEqual(pkg.files, ["maker", "plugin.json"]);
   assert.equal(pkg.scripts.test, "node --test --test-timeout=120000 test/");
-  // >=0.0.61: core 0.0.60 refuses the maker field of plugin.json as an unknown field, and 0.0.61 is the first core that reads it.
-  assert.equal(pkg.engines.soksak, ">=0.0.61");
+  // ^0.0.61: core 0.0.60 refuses the maker field of plugin.json as an unknown field, and 0.0.61 is the first core that reads it. A range
+  // ^0.0.z admits core 0.0.z and every later 0.0 release (core docs/spec/installation.md#versions-and-ranges); the registry refuses an
+  // open range such as >=0.0.61, which contains a core newer than the newest listed core.
+  assert.equal(pkg.engines.soksak, "^0.0.61");
 });
