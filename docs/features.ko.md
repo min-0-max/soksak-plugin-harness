@@ -1,6 +1,6 @@
 # 기능
 
-- [!] H11 — P1: `plugin.json`의 `maker` 필드를 version 0.0.4으로 release한다. registry format 4 build가 목록에 오른 최신 version에서 읽는다. 보류: main push와 0.0.4 release run. 원인: core v0.0.60의 `plugin-api`는 목록에 없는 `plugin.json` 필드를 거부하므로 `maker`를 `unknown field maker`로 거부한다. core는 F1217-9-2-1에서 `maker`를 목록에 추가했고, 이는 core v0.0.61에 든다. 재개 조건: core v0.0.61 release가 끝난다(core F1208-2).
+- [~] H11 — P1: `plugin.json`의 `maker` 필드를 version 0.0.4으로 release한다. registry format 4 build가 목록에 오른 최신 version에서 읽는다. 남은 것: main으로의 push와 release 실행. 재개: `maker`를 읽는 core 0.0.61이 릴리즈되었다.
 - [o] H12 — P1: plugin의 `engines.soksak` 범위는 `maker`를 읽는 core release를 포함하는 `>=0.0.61`이다. 입력: 범위 `^0.0.41`은 0.0.41만 포함한다. 0.0.z version의 caret 범위는 0.0.z만 허용하므로 core 0.0.60과 0.0.61이 plugin을 거부한다. 기대: 범위는 `>=0.0.61`이다. core가 plugin이 쓰는 manifest 필드를 추가한 release는 `maker`를 추가한 core F1217-9-2-1이다. Red: `package.json names the plugin release folders` 테스트가 `actual: '^0.0.41'`로 실패했다. Green: `pnpm test`가 33개 테스트를 통과한다.
 - [o] H10 — P1: package.json의 repository 필드는 registry가 요구하는 https 주소 https://github.com/min-0-max/soksak-plugin-harness로 저장소를 적는다. 입력: 필드가 npm 형식 git+https://github.com/min-0-max/soksak-plugin-harness.git였다. 동작: 필드는 https://github.com/min-0-max/soksak-plugin-harness를 담는다. 검증: make check 통과.
 - [o] F1250-6 — P1, core F1250을 따른다: `plugin.json`은 publisher `maker`를 `soksak`으로 선언한다. core plugin reader가 이를 요구한다. Red: 현재 core의 `validateManifest`가 HEAD의 manifest를 `plugin harness: maker is required`로 거부했다. Green: 변환된 manifest가 `validateManifest`를 통과한다.
