@@ -2,6 +2,7 @@
 
 [한국어](CHANGELOG.ko.md)
 
+- H11: Version 0.0.5 is released.
 - H13: The version is 0.0.5, and the `engines.soksak` range is `^0.0.61`, which the registry accepts.
 - H11: The version is 0.0.4, which releases the `maker` field of `plugin.json` for the registry format 4 build, which reads it from the newest listed version.
 - H10: The package.json repository field is https://github.com/min-0-max/soksak-plugin-harness, the form that the registry requires.
