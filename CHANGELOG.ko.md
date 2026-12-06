@@ -2,6 +2,7 @@
 
 [English](CHANGELOG.md)
 
+- H14: main push는 검사만 실행한다. 사람이 `gh workflow run release.yml -R min-0-max/soksak-plugin-harness --ref main`으로 release를 시작한다.
 - H11: version 0.0.5가 릴리즈됐다.
 - H13: version은 0.0.5이고, `engines.soksak` 범위는 registry가 받는 `^0.0.61`이다.
 - H11: version은 0.0.4이고, registry format 4 build가 목록에 오른 최신 version에서 읽는 `plugin.json`의 `maker` 필드를 release한다.
