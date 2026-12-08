@@ -2,6 +2,7 @@
 
 [한국어](CHANGELOG.ko.md)
 
+- H15: A push to main and a pull request start no workflow; a person runs the checks with `gh workflow run ci.yml -R min-0-max/soksak-plugin-harness --ref main`, and a release runs them through `release.yml`.
 - H14: A push to main runs only the checks; a person starts a release with `gh workflow run release.yml -R min-0-max/soksak-plugin-harness --ref main`.
 - H11: Version 0.0.5 is released.
 - H13: The version is 0.0.5, and the `engines.soksak` range is `^0.0.61`, which the registry accepts.
